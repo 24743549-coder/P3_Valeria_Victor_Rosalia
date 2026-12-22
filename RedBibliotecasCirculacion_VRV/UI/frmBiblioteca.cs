@@ -6,5 +6,20 @@ namespace RedBibliotecasCirculacion_VRV
         {
             InitializeComponent();
         }
+
+        private void frmBiblioteca_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void statusStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+        {
+
+        }
+
+        private void toolStripContainer1_ContentPanel_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
