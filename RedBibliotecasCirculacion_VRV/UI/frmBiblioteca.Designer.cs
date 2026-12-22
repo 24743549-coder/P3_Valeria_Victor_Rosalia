@@ -43,10 +43,11 @@
             tabControl1.Controls.Add(tabPage1);
             tabControl1.Controls.Add(tabPage2);
             tabControl1.Controls.Add(tabPage3);
-            tabControl1.Location = new Point(12, 12);
+            tabControl1.Dock = DockStyle.Fill;
+            tabControl1.Location = new Point(0, 0);
             tabControl1.Name = "tabControl1";
             tabControl1.SelectedIndex = 0;
-            tabControl1.Size = new Size(860, 508);
+            tabControl1.Size = new Size(884, 561);
             tabControl1.TabIndex = 0;
             // 
             // tabPage1
@@ -54,7 +55,7 @@
             tabPage1.Location = new Point(4, 24);
             tabPage1.Name = "tabPage1";
             tabPage1.Padding = new Padding(3);
-            tabPage1.Size = new Size(852, 480);
+            tabPage1.Size = new Size(876, 533);
             tabPage1.TabIndex = 0;
             tabPage1.Text = "Sedes";
             tabPage1.UseVisualStyleBackColor = true;
@@ -64,7 +65,7 @@
             tabPage2.Location = new Point(4, 24);
             tabPage2.Name = "tabPage2";
             tabPage2.Padding = new Padding(3);
-            tabPage2.Size = new Size(768, 391);
+            tabPage2.Size = new Size(852, 480);
             tabPage2.TabIndex = 1;
             tabPage2.Text = "Reporte";
             tabPage2.UseVisualStyleBackColor = true;
@@ -74,7 +75,7 @@
             tabPage3.Location = new Point(4, 24);
             tabPage3.Name = "tabPage3";
             tabPage3.Padding = new Padding(3);
-            tabPage3.Size = new Size(768, 391);
+            tabPage3.Size = new Size(852, 480);
             tabPage3.TabIndex = 2;
             tabPage3.Text = "Consultas";
             tabPage3.UseVisualStyleBackColor = true;
